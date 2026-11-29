@@ -1,4 +1,4 @@
-# Legitimate LLC Homebrew tap
+# NTF-AI Homebrew tap
 
 ```sh
 brew install legitimate-apps/tap/ntf-ai
