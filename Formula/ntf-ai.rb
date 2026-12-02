@@ -3,8 +3,8 @@ class NtfAi < Formula
 
   desc "Phone notifications and replies for AI agents, over the ntfy protocol"
   homepage "https://ntf-ai.app"
-  url "https://files.pythonhosted.org/packages/d9/db/98384b068c6eca6d800018236ce7441f9812961a36eec2b252eebe079dfc/ntf_ai-0.6.0.tar.gz"
-  sha256 "01ee6d86756851eb5875a0bc63e5f096d6404797a8ae8f44bb537dae2b514527"
+  url "https://files.pythonhosted.org/packages/98/d4/6e9b93395188d2a7221b0f12cdc1533d6419b95134dbfc76de381bbfea77/ntf_ai-0.6.1.tar.gz"
+  sha256 "6bffff9c8ba0f51256e192025bf375e50aa6a1bab1f3264d25b68b5510ba1b35"
   license "MIT"
 
   depends_on "python@3.14"
