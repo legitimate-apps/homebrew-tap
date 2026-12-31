@@ -1,14 +1,4 @@
-# Homebrew tap of Legitimate LLC
-
-## Fleet Remote
-
-```sh
-brew install legitimate-apps/tap/fleet-remote && fleet-remote setup
-```
-
-The Mac part of [Fleet Remote](https://legitimateapps.com/fleet-remote), an iPhone and iPad app that reads and answers the coding agents on your Mac.
-
-## NTF-AI
+# NTF-AI Homebrew tap
 
 ```sh
 brew install legitimate-apps/tap/ntf-ai
